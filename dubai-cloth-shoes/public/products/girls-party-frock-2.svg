@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Girls&#x27; Party Frock sample image">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c0dfdf"/><stop offset="1" stop-color="#adbcda"/></linearGradient></defs>
+<rect width="800" height="800" fill="url(#g)"/>
+<circle cx="400" cy="400" r="290" fill="#ffffff" opacity=".45"/>
+<g transform="translate(80.0,70) scale(0.8)">
+  <path d="M330 170 L400 200 L470 170 L610 240 L565 355 L515 322 L525 690 L275 690 L285 322 L235 355 L190 240 Z" fill="#1e8c8c"/>
+  <path d="M330 170 L400 245 L470 170 L400 200 Z" fill="#166969" opacity=".6"/>
+  <path d="M400 245 L400 690" stroke="#166969" stroke-width="5" opacity=".6"/>
+  <g fill="#ffffff" opacity=".9"><circle cx="400" cy="320" r="8"/><circle cx="400" cy="400" r="8"/><circle cx="400" cy="480" r="8"/></g>
+  <path d="M275 690 L525 690" stroke="#166969" stroke-width="10" opacity=".5"/>
+</g>
+<text x="400" y="742" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#14213d">Girls&#x27; Party Frock</text>
+<text x="400" y="775" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#14213d" opacity=".8">Sample image - replace with a real photo</text>
+</svg>

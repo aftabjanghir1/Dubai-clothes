@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Women&#x27;s Blush Sneakers sample image">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dbe1ef"/><stop offset="1" stop-color="#b5c2de"/></linearGradient></defs>
+<rect width="800" height="800" fill="url(#g)"/>
+<circle cx="400" cy="400" r="290" fill="#ffffff" opacity=".45"/>
+<g transform="translate(0,20)">
+  <path d="M150 520 C150 470 190 440 240 430 L330 330 C350 305 390 300 420 320 L470 360 C520 392 600 400 650 430 C690 455 700 490 700 520 L700 565 L150 565 Z" fill="#e8a9b5"/>
+  <path d="M330 330 C350 305 390 300 420 320 L470 360 L400 400 Z" fill="#ae7f88" opacity=".55"/>
+  <rect x="140" y="548" width="570" height="42" rx="21" fill="#ffffff"/>
+  <rect x="140" y="578" width="570" height="12" rx="6" fill="#000" opacity=".12"/>
+  <g stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity=".9"><path d="M355 372 L395 395"/><path d="M385 345 L430 372"/><path d="M420 330 L462 358"/></g>
+  <path d="M230 470 C300 455 380 470 450 505" stroke="#ffffff" stroke-width="8" fill="none" opacity=".55" stroke-linecap="round"/>
+</g>
+<text x="400" y="742" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#14213d">Women&#x27;s Blush Sneakers</text>
+<text x="400" y="775" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" fill="#14213d" opacity=".8">Sample image - replace with a real photo</text>
+</svg>
