@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#f8f2ea"/>
+  <circle cx="400" cy="360" r="220" fill="#a85a2a" opacity="0.14"/>
+  <path d="M180 460 C210 380, 310 350, 410 370 C500 388, 560 420, 625 435 C645 440, 650 470, 635 485 L175 485 C165 485, 170 470, 180 460 Z" fill="#a85a2a"/>
+  <rect x="170" y="485" width="470" height="22" rx="6" fill="#1a1412"/>
+  <rect x="175" y="505" width="110" height="24" rx="4" fill="#1a1412"/>
+  <text x="400" y="615" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="bold" fill="#2c221e">Double Monk Strap</text>
+  <text x="400" y="655" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#6b5b52">Cognac Italian Leather</text>
+</svg>
