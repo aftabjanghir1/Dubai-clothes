@@ -1,0 +1,3 @@
+import { MessageCircle } from "lucide-react";
+import { whatsappUrl } from "@/lib/whatsapp";
+export default function WhatsAppFloat() { return <a href={whatsappUrl("Hello Mutalib's Leather Factory. I would like to know more about your products.")} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp" className="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#286b48] text-white shadow-xl"><MessageCircle size={25}/></a>; }

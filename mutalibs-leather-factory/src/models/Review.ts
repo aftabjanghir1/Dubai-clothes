@@ -1,0 +1,3 @@
+import mongoose, { Schema, models, model } from "mongoose";
+const ReviewSchema = new Schema({ customerName: String, quote: { type: String, required: true }, rating: { type: Number, min: 1, max: 5, default: 5 }, source: String, verified: { type: Boolean, default: false }, active: { type: Boolean, default: false } }, { timestamps: true });
+export default models.Review || model("Review", ReviewSchema);

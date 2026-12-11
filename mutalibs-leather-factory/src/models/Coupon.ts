@@ -1,0 +1,3 @@
+import mongoose, { Schema, models, model } from "mongoose";
+const CouponSchema = new Schema({ code: { type: String, unique: true, required: true, uppercase: true }, discountType: { type: String, enum: ["percentage","fixed"], required: true }, value: { type: Number, min: 0, required: true }, active: { type: Boolean, default: true }, expiresAt: Date, usageLimit: Number, usedCount: { type: Number, default: 0 } }, { timestamps: true });
+export default models.Coupon || model("Coupon", CouponSchema);

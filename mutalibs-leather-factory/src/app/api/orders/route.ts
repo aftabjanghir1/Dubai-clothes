@@ -1,0 +1,6 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { connectDB } from "@/lib/db";
+import Order from "@/models/Order";
+const schema=z.object({customer:z.object({name:z.string().min(2),phone:z.string().min(7),city:z.string().min(2),address:z.string().min(8)}),items:z.array(z.object({id:z.string(),name:z.string(),price:z.number().nonnegative(),quantity:z.number().int().min(1),size:z.string().optional(),color:z.string().optional()})).min(1),subtotal:z.number().nonnegative(),total:z.number().nonnegative(),paymentMethod:z.literal("COD")});
+export async function POST(req:Request){try{const parsed=schema.safeParse(await req.json());if(!parsed.success)return NextResponse.json({error:"Invalid order details."},{status:400});await connectDB();const trackingId=`MLF-${Date.now().toString(36).toUpperCase()}`;const doc=await Order.create({...parsed.data,trackingId,items:parsed.data.items.map(i=>({productId:i.id,name:i.name,price:i.price,quantity:i.quantity,size:i.size,color:i.color}))});return NextResponse.json({trackingId:doc.trackingId},{status:201});}catch{return NextResponse.json({error:"Unable to save order. Check database configuration."},{status:500});}}

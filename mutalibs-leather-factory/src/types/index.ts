@@ -1,0 +1,1 @@
+export type Product = { _id: string; name: string; slug: string; category: string; price: number; images: string[]; sizes: string[]; colors: string[]; stock: number; description: string; featured?: boolean };
