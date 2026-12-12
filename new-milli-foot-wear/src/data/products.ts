@@ -34,7 +34,6 @@ export const products: Product[] = [
     "audience": "Men",
     "description": "Easy-going casual footwear for daily wear.",
     "price": 2890,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1614252369475-53145fc6e1b7?auto=format&fit=crop&w=900&q=85"
     ],
@@ -59,7 +58,6 @@ export const products: Product[] = [
     "audience": "Men",
     "description": "A timeless formal silhouette for smart occasions.",
     "price": 4650,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1614252369475-53145fc6e1b7?auto=format&fit=crop&w=900&q=85"
     ],
@@ -108,7 +106,6 @@ export const products: Product[] = [
     "audience": "Men",
     "description": "Simple slip-on styling for relaxed days.",
     "price": 2450,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85"
     ],
@@ -133,7 +130,6 @@ export const products: Product[] = [
     "audience": "Men",
     "description": "Minimal canvas-inspired low-top shoes.",
     "price": 2200,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85"
     ],
@@ -185,7 +181,6 @@ export const products: Product[] = [
     "audience": "Women",
     "description": "Versatile flats for a simple, polished outfit.",
     "price": 1850,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85"
     ],
@@ -210,7 +205,6 @@ export const products: Product[] = [
     "audience": "Women",
     "description": "Casual footwear designed for everyday outfits.",
     "price": 2690,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85"
     ],
@@ -260,7 +254,6 @@ export const products: Product[] = [
     "audience": "Women",
     "description": "An easy-wearing option for daily routines.",
     "price": 1990,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85"
     ],
@@ -286,7 +279,6 @@ export const products: Product[] = [
     "audience": "Women",
     "description": "Open and airy styling for warmer days.",
     "price": 1750,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85"
     ],
@@ -311,7 +303,6 @@ export const products: Product[] = [
     "audience": "Kids",
     "description": "Sporty everyday shoes for little explorers.",
     "price": 2100,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
     ],
@@ -337,7 +328,6 @@ export const products: Product[] = [
     "audience": "Kids",
     "description": "A neat, practical school-shoe style.",
     "price": 1950,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85"
     ],
@@ -388,7 +378,6 @@ export const products: Product[] = [
     "audience": "Kids",
     "description": "Comfortable-looking open style for sunny days.",
     "price": 1450,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=85"
     ],
@@ -413,7 +402,6 @@ export const products: Product[] = [
     "audience": "Men",
     "description": "Relaxed slides for casual off-duty moments.",
     "price": 1350,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85"
     ],
@@ -439,7 +427,6 @@ export const products: Product[] = [
     "audience": "Men",
     "description": "Boot-inspired style for a bold casual outfit.",
     "price": 5200,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85"
     ],
@@ -463,7 +450,6 @@ export const products: Product[] = [
     "audience": "Women",
     "description": "A sporty profile for active everyday styling.",
     "price": 3550,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=85"
     ],
@@ -488,7 +474,6 @@ export const products: Product[] = [
     "audience": "Women",
     "description": "Easy slip-on style with a modern shape.",
     "price": 2150,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85"
     ],
@@ -513,7 +498,6 @@ export const products: Product[] = [
     "audience": "Kids",
     "description": "Easy fastening style for busy little days.",
     "price": 1850,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85"
     ],
@@ -539,7 +523,6 @@ export const products: Product[] = [
     "audience": "Men",
     "description": "A clean formal option for work and occasions.",
     "price": 4250,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=85"
     ],
@@ -565,7 +548,6 @@ export const products: Product[] = [
     "audience": "Women",
     "description": "A versatile sandal for relaxed daily wear.",
     "price": 1650,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=85"
     ],
@@ -591,7 +573,6 @@ export const products: Product[] = [
     "audience": "Kids",
     "description": "A playful sneaker look for everyday outfits.",
     "price": 2050,
-    "originalPrice": null,
     "images": [
       "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85"
     ],
